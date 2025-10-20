@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning des Cours et Formations 📅</title>
+    <style>
+        /* Variables de Couleurs pour un thème Premium */
+        :root {
+            --bleu-marine: #0F1D38; /* Fond Principal */
+            --terracotta: #D37B6D; /* Accent Principal */
+            --orange-vif: #FF9933; /* Accent Secondaire/Boutons */
+            --blanc-creme: #F4F4F9; /* Texte clair */
+            --gris-moyen: #A0AEC0; /* Texte secondaire */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--bleu-marine);
+            color: var(--blanc-creme);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--terracotta);
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            letter-spacing: 1.5px;
+            border-bottom: 3px solid var(--terracotta);
+            padding-bottom: 10px;
+            display: inline-block;
+            width: auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .card-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.08); /* Légère transparence pour la profondeur */
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: left;
+            border-top: 5px solid var(--terracotta);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .card-title {
+            color: var(--blanc-creme);
+            font-size: 1.3em;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .card-meta {
+            font-size: 0.9em;
+            color: var(--gris-moyen);
+            margin-bottom: 15px;
+        }
+
+        .card-meta span {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .card-meta strong {
+            color: var(--terracotta);
+            font-weight: normal;
+            margin-right: 5px;
+        }
+
+        .card-type {
+            display: inline-block;
+            background-color: var(--terracotta);
+            color: var(--bleu-marine);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.8em;
+            margin-right: 10px;
+        }
+
+        .td-type {
+            background-color: var(--orange-vif);
+        }
+
+        .link-button {
+            display: block;
+            width: 100%;
+            padding: 10px 15px;
+            margin-top: 15px;
+            background-color: var(--orange-vif);
+            color: var(--bleu-marine);
+            text-align: center;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .link-button:hover {
+            background-color: #FFB366; /* Orange plus clair */
+            transform: translateY(-1px);
+        }
+
+        /* Médias Queries pour les petits écrans */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Planning Formations 🗓️</h1>
+
+        <ul class="card-list">
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">BLOC1/ Le calcul de l'indemnité de licenciement et Cas Pratique</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 17/10/2025</span>
+                    <span><strong>Heure:</strong> 14:00 - 16:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/95633/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">BLOC1/ Les diverses cotisations sociales</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 16/10/2025</span>
+                    <span><strong>Heure:</strong> 11:00 - 12:30</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/95587/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">BLOC1/Calcul des IJSS (cours et cas pratique)</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 13/10/2025</span>
+                    <span><strong>Heure:</strong> 10:00 - 12:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/95585/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">BLOC1/ Le maintien de salaire</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 10/10/2025</span>
+                    <span><strong>Heure:</strong> 15:00 - 16:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/95632/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">BLOC1/ Les heures complémentaires</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 10/10/2025</span>
+                    <span><strong>Heure:</strong> 13:00 - 14:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/95631/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">BLOC1/ Les heures supplémentaires et les dimanches travaillés</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 10/10/2025</span>
+                    <span><strong>Heure:</strong> 10:00 - 12:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/95630/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">BLOC1/ La retenue pour absence</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 09/10/2025</span>
+                    <span><strong>Heure:</strong> 12:00 - 13:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/95506/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type td-type">Travaux Dirigés</span>
+                <h2 class="card-title">Établissement d'un bulletin de salaire d'apprenti - Cas Pratique</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 16/05/2025</span>
+                    <span><strong>Heure:</strong> 12:00 - 14:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/83327/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">Les CP et l'indemnité de Congés payés - Cas Pratique</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 31/01/2025</span>
+                    <span><strong>Heure:</strong> 12:00 - 14:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/81383/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">Le contrat à temps partiel (TP) - traitement bulletin de salaire</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 15/01/2025</span>
+                    <span><strong>Heure:</strong> 13:00 - 14:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/81385/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            <li class="card">
+                <span class="card-type">Cours</span>
+                <h2 class="card-title">Les heures supplémentaires (HS) et dimanches travaillés</h2>
+                <div class="card-meta">
+                    <span><strong>Date:</strong> 13/01/2025</span>
+                    <span><strong>Heure:</strong> 12:00 - 14:00</span>
+                </div>
+                <a href="https://app.comptalia.com/v3/events/81384/stream" class="link-button" target="_blank">Accéder au Stream 🔗</a>
+            </li>
+            
+        </ul>
+    </div>
+</body>
+</html>
